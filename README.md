@@ -3,13 +3,15 @@
 **Seu companheiro completo para Tibia — direto no bolso.**
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.6-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.7-blue?style=for-the-badge)
 ![Grátis](https://img.shields.io/badge/100%25-gr%C3%A1tis-success?style=for-the-badge)
 ![Sem anúncios](https://img.shields.io/badge/sem-an%C3%BAncios-success?style=for-the-badge)
 
 O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consulta todo dia: ficha de personagens, histórico de experiência, guilds, rankings, boosted do dia e um monitor de favoritos que te avisa na hora em que algo acontece.
 
 ## 🆕 Novidades
+
+- ✨ **Imbuements offline, preço NPC, hunts solo e mais (2.3.7)** — as 144 imagens dos imbuements agora vêm dentro do APK (a aba Imbuements é 100% offline, igual aos charms); o detalhe da criatura mostra o preço de venda em NPC ao lado de cada item do loot e o valor total; o Hunt Analyzer agora salva hunts solo só no aparelho (nova aba "Hunts solo" em "Mais", com lista e detalhe); a tela de Magias ganhou campo de level e filtro de vocação (mostra só o que o level permite e qual é a próxima); e os favoritos agora reordenam arrastando pela alça de cada linha
 
 - 🖼️ **Ícones dos Charms embutidos (2.3.6)** — as imagens dos 25 charms agora vêm dentro do APK: antes eram baixadas do TibiaWiki BR, que bloqueava o carregamento, e a tela mostrava só o ícone genérico. A aba Charms agora é 100% offline, igual aos dados
 
