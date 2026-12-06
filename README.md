@@ -3,13 +3,27 @@
 **Seu companheiro completo para Tibia — direto no bolso.**
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.8-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.15-blue?style=for-the-badge)
 ![Grátis](https://img.shields.io/badge/100%25-gr%C3%A1tis-success?style=for-the-badge)
 ![Sem anúncios](https://img.shields.io/badge/sem-an%C3%BAncios-success?style=for-the-badge)
 
 O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consulta todo dia: ficha de personagens, histórico de experiência, guilds, rankings, boosted do dia e um monitor de favoritos que te avisa na hora em que algo acontece.
 
 ## 🆕 Novidades
+
+- 🧭 **Busca de novembro acha a seta e total de 14 dias certo (2.3.15)** — o ganho de 05/12 (+13,5M) já aparecia no dia certo, mas o total de 14 dias vinha 13,5M acima do site porque a busca do mês anterior falhava; o app agora acha a seta do mês anterior na página nova (as setas são ícones, sem texto) e fecha os 14 dias só com a tabela do site
+
+- 🎯 **XP diária no dia certo (2.3.14)** — o ganho de cada dia agora cai no dia certo: o dado antigo da página não era o mesmo da tabela "Histórico Diário" do site, então o app passou a ler a tabela (e busca o mês anterior para fechar os 14 dias)
+
+- 🛡️ **Histórico de XP passa por cima do bloqueio (2.3.13)** — a página traz a tabela de XP junto com um aviso de bloqueio, e o app recusava capturar por causa do aviso; agora a tabela com linhas passa por cima dele, e o aviso só veta quando não há dado nenhum
+
+- 📡 **Resgate registra o que o app vê e busca novembro (2.3.12)** — a tela de resgate agora registra no log o que o app enxerga na página (mês, tabela, bloqueio) e, depois de capturar o mês aberto, busca o mês anterior para fechar os 14 dias sem depender só do cache
+
+- 📅 **XP diária volta a atualizar (2.3.11)** — o site redesenhou a ficha do personagem e o histórico parou em 1º/dez; o app agora lê as linhas da tabela "Histórico Diário" da aba Histórico direto da página, e a tela de resgate abre na mesma aba
+
+- ⏱️ **Contador regressivo na tela de resgate (2.3.10)** — a tela de verificação do site agora mostra quanto tempo falta (3:00 no início, contando até 0:00) com uma barra fina do tempo decorrido
+
+- 🛟 **Resgate do Cloudflare com histórico desatualizado (2.3.9)** — quando o histórico de XP fica preso no cache velho (mais de 24h sem atualizar), a ficha mostra um card "Histórico desatualizado" com o botão "Passar pela verificação do site": passar no desafio uma vez destrava as próximas cargas
 
 - 🖼️ **Imagens dos itens no loot e loot sem duplicata (2.3.8)** — cada item do loot da criatura agora mostra a sua sprite na linha (1043 sprites embutidas no APK, carregadas do Fandom — antes a linha mostrava só um pontinho genérico); e o detalhe da criatura não repete mais o mesmo item duas vezes — as listas do TibiaData e do Fandom agora são juntadas por nome normalizado (sem diferença de maiúscula/minúscula nem de singular/plural), então cada item aparece uma vez só, com a raridade e o preço NPC resolvidos
 
