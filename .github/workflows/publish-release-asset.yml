@@ -26,14 +26,19 @@ jobs:
   upload:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Remontar o APK e conferir o sha256
+        env:
+          INPUT_FILE: ${{ inputs.file }}
+          INPUT_SHA256: ${{ inputs.sha256 }}
         run: |
           mkdir -p out
-          cat apk-parts/part-* > "out/${{ inputs.file }}"
-          echo "${{ inputs.sha256 }}  out/${{ inputs.file }}" | sha256sum -c -
+          cat apk-parts/part-* > "out/$INPUT_FILE"
+          echo "$INPUT_SHA256  out/$INPUT_FILE" | sha256sum -c -
           ls -l out
       - name: Anexar o APK à release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ inputs.tag }}" "out/${{ inputs.file }}" --repo "$GITHUB_REPOSITORY" --clobber
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_FILE: ${{ inputs.file }}
+        run: gh release upload "$INPUT_TAG" "out/$INPUT_FILE" --repo "$GITHUB_REPOSITORY" --clobber
