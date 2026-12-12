@@ -3,13 +3,15 @@
 **Seu companheiro completo para Tibia — direto no bolso.**
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.16-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3.17-blue?style=for-the-badge)
 ![Grátis](https://img.shields.io/badge/100%25-gr%C3%A1tis-success?style=for-the-badge)
 ![Sem anúncios](https://img.shields.io/badge/sem-an%C3%BAncios-success?style=for-the-badge)
 
 O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consulta todo dia: ficha de personagens, histórico de experiência, guilds, rankings, boosted do dia e um monitor de favoritos que te avisa na hora em que algo acontece.
 
 ## 🆕 Novidades
+
+- 🔒 **Melhorias de segurança e estabilidade (2.3.17)** — atualização recomendada para todos: versões anteriores param de salvar hunts no servidor e de sincronizar o backup na nuvem (os alertas continuam funcionando normalmente)
 
 - 🔍 **Dezembro não some mais quando novembro chega (2.3.16)** — a busca do mês anterior funcionava, mas dezembro sumia da tela quando novembro chegava; o app agora só aceita série que termine no mês aberto, guarda de onde veio cada série (tabela ou dado antigo) e nunca mistura as duas — o total de 14 dias (139.007.459) e o melhor dia (21/11) batem com o site
 
