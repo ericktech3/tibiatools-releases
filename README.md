@@ -11,6 +11,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 ## 🆕 Novidades
 
+- 🔔 **Alertas e monitoramento mais confiáveis** — correções e melhorias de estabilidade; atualização recomendada quando sair
+
 - 🔔 **Alertas mais confiáveis (2.4.3)** — correções e melhorias de estabilidade; atualização recomendada
 
 - 🧰 **Melhorias internas e de estabilidade (2.4.1)** — atualização recomendada
