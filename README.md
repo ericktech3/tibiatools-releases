@@ -3,7 +3,7 @@
 **Seu companheiro completo para Tibia — direto no bolso.**
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.4.2-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.4.3-blue?style=for-the-badge)
 ![Grátis](https://img.shields.io/badge/100%25-gr%C3%A1tis-success?style=for-the-badge)
 ![Sem anúncios](https://img.shields.io/badge/sem-an%C3%BAncios-success?style=for-the-badge)
 
@@ -11,7 +11,7 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 ## 🆕 Novidades
 
-- 🔔 **Alertas mais confiáveis (2.4.2)** — correções e melhorias de estabilidade; atualização recomendada
+- 🔔 **Alertas mais confiáveis (2.4.3)** — correções e melhorias de estabilidade; atualização recomendada
 
 - 🧰 **Melhorias internas e de estabilidade (2.4.1)** — atualização recomendada
 
