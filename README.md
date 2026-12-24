@@ -11,6 +11,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 ## 🆕 Novidades
 
+- 🪄 **Fim da varinha (em breve)** — nova seção na calculadora de treino: informe as cargas restantes e veja quanto tempo falta e que horas a varinha acaba
+
 - 🏋️ **Calculadora de treino mais confiável (2.4.6)** — correções e melhorias de estabilidade; atualização recomendada
 
 - 🔔 **Alertas mais confiáveis (2.4.5)** — correções e melhorias de estabilidade; atualização recomendada
