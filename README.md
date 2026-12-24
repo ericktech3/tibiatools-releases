@@ -11,6 +11,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 ## 🆕 Novidades
 
+- 🏋️ **Calculadora de treino mais confiável** — correções e melhorias de estabilidade; atualização recomendada quando sair
+
 - 🔔 **Alertas e monitoramento mais confiáveis** — correções e melhorias de estabilidade; atualização recomendada quando sair
 
 - 🔔 **Alertas mais confiáveis (2.4.5)** — correções e melhorias de estabilidade; atualização recomendada
