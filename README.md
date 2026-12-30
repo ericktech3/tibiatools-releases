@@ -11,6 +11,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 ## 🆕 Novidades
 
+- 👆 **Em breve** — toque num personagem online na tela do mundo para abrir a ficha dele direto
+
 - 🧰 **Melhorias de segurança e estabilidade (2.4.12)** — atualização recomendada
 
 - 🧰 **Melhorias de segurança e estabilidade (2.4.11)** — atualização recomendada
