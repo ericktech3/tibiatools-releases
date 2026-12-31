@@ -3,13 +3,17 @@
 **Seu companheiro completo para Tibia — direto no bolso.**
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.4.15-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.5.0-blue?style=for-the-badge)
 ![Grátis](https://img.shields.io/badge/100%25-gr%C3%A1tis-success?style=for-the-badge)
 ![Sem anúncios](https://img.shields.io/badge/sem-an%C3%BAncios-success?style=for-the-badge)
 
-O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consulta todo dia: ficha de personagens, histórico de experiência, guilds, rankings, boosted do dia e um monitor de favoritos que te avisa na hora em que algo acontece.
+O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consulta todo dia: ficha de personagens, histórico de experiência, guilds, rankings, boosted do dia e um monitor de favoritos que avisa você na hora em que algo acontece.
 
 ## 🆕 Novidades
+
+- 🌍 **Agora em três idiomas (2.5)** — o Tibia Tools fala **português, inglês e espanhol**: o idioma segue o do seu aparelho automaticamente, nas telas e nas notificações. Aparelho em outro idioma? O app abre em inglês. Números, datas e horas também seguem o formato do idioma.
+- 🔔 **Notificações refeitas (2.5)** — os avisos de favoritos (online, level up, morte), boosted e mini world changes foram refeitos: **um aviso só por evento, sem duplicar**, com o app aberto, em segundo plano ou fechado. Dispensar um aviso não faz outro igual aparecer minutos depois, e tocar no aviso abre direto a ficha do personagem.
+- 🧰 **Mais confiável no dia a dia (2.5)** — quando um dado exibido está desatualizado, o app avisa em vez de fingir que está fresco; calculadoras e backup ganharam limites de segurança; site e política de privacidade atualizados nos três idiomas. Atualização recomendada para todos.
 
 - 🔔 **Alertas sem duplicar (2.4.15)** — melhorias de estabilidade nos avisos; atualização recomendada
 
@@ -61,31 +65,31 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 - 🛟 **Resgate do Cloudflare com histórico desatualizado (2.3.9)** — quando o histórico de XP fica preso no cache velho (mais de 24h sem atualizar), a ficha mostra um card "Histórico desatualizado" com o botão "Passar pela verificação do site": passar no desafio uma vez destrava as próximas cargas
 
-- 🖼️ **Imagens dos itens no loot e loot sem duplicata (2.3.8)** — cada item do loot da criatura agora mostra a sua sprite na linha (1043 sprites embutidas no APK, carregadas do Fandom — antes a linha mostrava só um pontinho genérico); e o detalhe da criatura não repete mais o mesmo item duas vezes — as listas do TibiaData e do Fandom agora são juntadas por nome normalizado (sem diferença de maiúscula/minúscula nem de singular/plural), então cada item aparece uma vez só, com a raridade e o preço NPC resolvidos
+- 🖼️ **Imagens dos itens no loot e loot sem duplicata (2.3.8)** — cada item do loot da criatura agora mostra a sua sprite na linha (1043 sprites embutidas no APK, carregadas da internet — antes a linha mostrava só um pontinho genérico); e o detalhe da criatura não repete mais o mesmo item duas vezes — as duas listas de loot agora são juntadas por nome normalizado (sem diferença de maiúscula/minúscula nem de singular/plural), então cada item aparece uma vez só, com a raridade e o preço NPC resolvidos
 
 - ✨ **Imbuements offline, preço NPC, hunts solo e mais (2.3.7)** — as 144 imagens dos imbuements agora vêm dentro do APK (a aba Imbuements é 100% offline, igual aos charms); o detalhe da criatura mostra o preço de venda em NPC ao lado de cada item do loot e o valor total; o Hunt Analyzer agora salva hunts solo só no aparelho (nova aba "Hunts solo" em "Mais", com lista e detalhe); a tela de Magias ganhou campo de level e filtro de vocação (mostra só o que o level permite e qual é a próxima); e os favoritos agora reordenam arrastando pela alça de cada linha
 
-- 🖼️ **Ícones dos Charms embutidos (2.3.6)** — as imagens dos 25 charms agora vêm dentro do APK: antes eram baixadas do TibiaWiki BR, que bloqueava o carregamento, e a tela mostrava só o ícone genérico. A aba Charms agora é 100% offline, igual aos dados
+- 🖼️ **Ícones dos Charms embutidos (2.3.6)** — as imagens dos 25 charms agora vêm dentro do APK: antes eram baixadas da internet, e o carregamento era bloqueado, e a tela mostrava só o ícone genérico. A aba Charms agora é 100% offline, igual aos dados
 
-- 🛡️ **Blessings, Charms, casas na ficha e mortes recentes (2.3.5)** — nova calculadora de Blessings (custo de 5 regulares, 7, 7 + Twist of Fate e Inquisição pelo level); referência offline dos 25 charms (14 Majors + 11 Minors) com efeito e custo por estágio, busca e filtros; a ficha do char agora mostra as casas do personagem (nome, cidade e até quando está paga) com detalhe ao tocar; Boosted clicável (toque na criatura abre o detalhe na Enciclopédia, toque no boss pergunta se abre o wiki); e mortes recentes na tela de Favoritos (últimas 5 por favorito) e no detalhe da guild (últimas 20 + resumo)
+- 🛡️ **Blessings, Charms, casas na ficha e mortes recentes (2.3.5)** — nova calculadora de Blessings (custo de 5 regulares, 7, 7 + Twist of Fate e Inquisição pelo level); referência offline dos 25 charms (14 Majors + 11 Minors) com efeito e custo por estágio, busca e filtros; a ficha do personagem agora mostra as casas do personagem (nome, cidade e até quando está paga) com detalhe ao tocar; Boosted clicável (toque na criatura abre o detalhe na Enciclopédia, toque no boss pergunta se abre a página do boss); e mortes recentes na tela de Favoritos (últimas 5 por favorito) e no detalhe da guild (últimas 20 + resumo)
 
-- 🏠 **Home personalizável e ranking do Top numerado (2.3.4)** — "Personalizar início" (botão de ajuste na saudação da Home ou no "Mais"): escolha o que aparece na Home e arraste para mudar a ordem das seções; o que estiver desligado fica oculto. O ranking do Top agora mostra 1, 2, 3... na lista exibida, em vez do rank global que pulava com o filtro de vocação
+- 🏠 **Home personalizável e ranking do Top numerado (2.3.4)** — "Personalizar início" (botão de ajuste na saudação da Home ou no "Mais"): escolha o que aparece na Home e arraste para mudar a ordem das seções; o que estiver desligado fica oculto. O ranking do Top agora mostra 1, 2, 3… na lista exibida, em vez do rank global que pulava com o filtro de vocação
 
-- 🛡️ **Crashlytics, Enciclopédia com último dado bom e filtros de casas combináveis (2.3.3)** — crashes não tratados agora vão para o Firebase Crashlytics; itens e criaturas mostram o último dado bom quando a rede falha (o detalhe da criatura e o complemento do Fandom também ganharam cache); os filtros de casas agora combinam (Alugadas e Em leilão juntas, Guildhall junto com um status) e o seletor de cidade ganhou "Todas as cidades", que busca as 15 cidades de uma vez mostrando a cidade em cada casa
+- 🛡️ **Crashlytics, Enciclopédia com último dado bom e filtros de casas combináveis (2.3.3)** — crashes não tratados agora vão para o Firebase Crashlytics; itens e criaturas mostram o último dado bom quando a rede falha (o detalhe da criatura e o complemento também ganhou cache); os filtros de casas agora combinam (Alugadas e Em leilão juntas, Guildhall junto com um status) e o seletor de cidade ganhou "Todas as cidades", que busca as 15 cidades de uma vez mostrando a cidade em cada casa
 
 - 💰 **Copiar comando, ícones de magia e filtros de casas (2.3.2)** — tocar numa transferência em Hunts da Party copia o comando do banco (`transfer 3333440 to Mavoca`) para colar no jogo; a lista de Magias agora mostra o ícone de cada magia; a lista de casas filtra por Todas, Alugadas, Em leilão e Guildhall; typo "Hit Crítco" corrigido para "Hit Crítico" nos imbuements
 
-- 🔗 **Achievements de volta + "Ver no site" (2.3.1)** — a seção de achievements na ficha do char voltou a mostrar os pontos e a lista; botão "Ver no site" nas telas de Hunt, party e guild abrindo o site https://hunts.tibiatools.online/ (agora com HTTPS, sem aviso de conexão insegura); no site, tocar numa transferência copia o comando do banco
+- 🔗 **Achievements de volta + "Ver no site" (2.3.1)** — a seção de achievements na ficha do personagem voltou a mostrar os pontos e a lista; botão "Ver no site" nas telas de Hunt, party e guild abrindo o site https://hunts.tibiatools.online/ (agora com HTTPS, sem aviso de conexão insegura); no site, tocar numa transferência copia o comando do banco
 
 - ⚔️ **Hunts da party e da guild (2.3.0)** — o Hunt Analyzer agora lê os blocos por membro do Session Data e salva a hunt no servidor; novas abas "Hunts da Party" (última hunt, comparativo com a anterior e acumulado) e "Hunts da Guild" (ranking de profit e XP); as mesmas hunts podem ser coladas e consultadas no site https://hunts.tibiatools.online/ — e o que é colado no site aparece no app (e vice-versa)
 
-- 🏠 **Home redesenhada (2.2.3)** — carrossel com as 5 notícias mais recentes, faixa de eventos com contagem, jogadores online agora (total de todos os mundos) e Boosted lado a lado (criatura e boss do dia em dois cards, no lugar do card herói); seção Hoje com resumo da manhã e server save, e último char com ícone da vocação
+- 🏠 **Home redesenhada (2.2.3)** — carrossel com as 5 notícias mais recentes, faixa de eventos com contagem, jogadores online agora (total de todos os mundos) e Boosted lado a lado (criatura e boss do dia em dois cards, no lugar do card herói); seção Hoje com resumo da manhã e server save, e último personagem com ícone da vocação
 
 - 🎴 **Card do Boosted mais compacto (2.2.2)** — o card herói da Home ficou ~14% mais baixo: menos espaço entre a criatura e o boss do dia e padding interno reduzido; sprites grandes (88px), fundo tonal e botão de atualizar continuam iguais
 
-- 🏠 **Home nova (2.2.1)** — a Home foi redesenhada: Boosted em destaque (criatura e boss do dia em tamanho grande, com fundo tonal), seção Hoje com o essencial do dia (resumo da manhã, contagem regressiva pro server save e próximo evento com contagem), última notícia e leilão seguido (casa, lance atual e tempo restante)
+- 🏠 **Home nova (2.2.1)** — a Home foi redesenhada: Boosted em destaque (criatura e boss do dia em tamanho grande, com fundo tonal), seção Hoje com o essencial do dia (resumo da manhã, contagem regressiva para o server save e próximo evento com contagem), última notícia e leilão seguido (casa, lance atual e tempo restante)
 
-- 🔔 **Avisos de eventos, Mundos e leilão de casa (2.2)** — o app avisa quando um evento começa (Double XP, Rapid Respawn, Double Loot e Double Daily Reward), na véspera e no dia, às 09:00; nova aba Mundos em "Mais" (jogadores online, PvP, localização, selo Premium/Experimental e detalhe com recorde); sino para seguir leilão de casa (avisa lance coberto, fim próximo e encerramento); histórico do char ("Já se chamou" e "Já morou em"); imagens dentro das notícias e aviso de notícia nova; servidor pelo nome (tibiatools.duckdns.org), então push e backup não dependem mais do IP fixo
+- 🔔 **Avisos de eventos, Mundos e leilão de casa (2.2)** — o app avisa quando um evento começa (Double XP, Rapid Respawn, Double Loot e Double Daily Reward), na véspera e no dia, às 09:00; nova aba Mundos em "Mais" (jogadores online, PvP, localização, selo Premium/Experimental e detalhe com recorde); sino para seguir leilão de casa (avisa lance coberto, fim próximo e encerramento); histórico do personagem ("Já se chamou" e "Já morou em"); imagens dentro das notícias e aviso de notícia nova; servidor pelo nome (tibiatools.duckdns.org), então push e backup não dependem mais do IP fixo
 
 - 📰 **Notícias, Casas, Criaturas e Eventos (2.1)** — novas abas em "Mais": últimas notícias do Tibia, casas por mundo e cidade (aluguel e leilão, agora com filtros por Todas, Alugadas, Em leilão e Guildhall), enciclopédia de criaturas com sprite, HP, XP, onde encontrar e loot, e calendário de Double XP, Rapid Respawn e Double Loot (próximo Double XP: 20 a 23/nov/2026); Magias (agora com o ícone de cada magia), Kill Statistics, Achievements na ficha e Top expandido; o boosted agora avisa sozinho quando muda, sprites nos imbuements, alerta de stamina cheia e aba "Mais" em ordem alfabética
 
@@ -93,8 +97,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 
 - 🖼️ **Sprite no detalhe da Enciclopédia (2.0.1)** — corrigido: a sprite do item aparecia na lista mas o detalhe ficava sem. O detalhe agora usa a mesma sprite da lista
 
-- 📖 **Enciclopédia de Itens (2.0)** — nova aba em "Mais": todos os itens do Tibia separados por tipo, como na TibiaWiki, com sprite, busca e detalhe completo (atributos, de quais criaturas dropa e de quais NPCs se compra/vende). Fonte: TibiaWiki BR com fallback Fandom, cache de 24h
-- 📦 **Dependências atualizadas + TibiaData v5 (2.0)** — fim dos avisos do build e o app já fala com a API v5 (a v4 desliga em 31/12/2026)
+- 📖 **Enciclopédia de Itens (2.0)** — nova aba em "Mais": todos os itens do Tibia separados por tipo, com sprite, busca e detalhe completo (atributos, de quais criaturas cai e de quais NPCs se compra/vende), com cache de 24h
+- 📦 **Dependências atualizadas (2.0)** — fim dos avisos do build e fonte de dados na versão mais recente
 - 📡 **Fim das duplicatas + servidor-primário (1.10)** — o monitor local relê o dedupe a cada ciclo (fim do post ~3 min depois do push) e o card atualizado não apita de novo; com o servidor saudável, os avisos de online, level e morte ao vivo chegam em segundos via push, com o monitor local de reserva
 - 🎨 **Visual novo (1.9)** — ícone e pré-splash novos: um brasão com dragão e elmo de cavaleiro, os dois de olhos vermelhos. [**Baixar a v1.9**](https://github.com/ericktech3/tibiatools-releases/releases/tag/v1.9)
 - 🔔 **Alertas de guild separados (1.8)** — cada guild favorita avisa quando membros **logarem**, quando **morrerem**, ou os dois — e a notificação traz o nome da guild
@@ -128,7 +132,7 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 - Calculadora da faixa de level para compartilhar experiência na party
 
 ### 🛡️ Blessings e Charms
-- **Calculadora de Blessings**: custo de 5 regulares, 7, 7 + Twist of Fate e Inquisição pelo level (valores do TibiaWiki)
+- **Calculadora de Blessings**: custo de 5 regulares, 7, 7 + Twist of Fate e Inquisição pelo level
 - **Charms (offline)**: os 25 charms com efeito e custo por estágio, busca e filtros por classe e papel, e a caixa "Como funciona" com as regras
 
 ### ⚔️ Hunts da party e da guild
@@ -146,8 +150,8 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 - **Mortes recentes no detalhe da guild** (últimas 20 + resumo de mortes e levels perdidos)
 
 ### 🏆 Rankings e mundo
-- **Top do servidor** (highscores) por categoria, numerado 1, 2, 3... na lista exibida
-- **Boosted creature** e **boosted boss** do dia — toque na criatura abre o detalhe na Enciclopédia, toque no boss pergunta se abre o wiki
+- **Top do servidor** (highscores) por categoria, numerado 1, 2, 3… na lista exibida
+- **Boosted creature** e **boosted boss** do dia — toque na criatura abre o detalhe na Enciclopédia, toque no boss pergunta se abre a página do boss
 - Rashid, eventos e informações do mundo
 - **Transferências**: quem entrou e quem saiu do seu servidor nos últimos 7 dias
 
@@ -159,7 +163,7 @@ O **Tibia Tools** reúne num app só, leve e rápido, tudo o que o jogador consu
 - Backup dos favoritos: exporte e importe quando trocar de aparelho
 
 ### 📖 Enciclopédia de Itens
-- Todos os itens do Tibia separados por tipo, como na TibiaWiki
+- Todos os itens do Tibia separados por tipo
 - Sprite, busca por nome e detalhe completo: atributos, **"Dropa de"** (criaturas) e **"Compra de / Vende para"** (NPCs)
 
 ### 🐉 Enciclopédia de Criaturas
